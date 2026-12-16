@@ -1,0 +1,30 @@
+# Azure / azd
+.azure/
+.env
+.env.*
+!.env.example
+*.local.json
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# .NET
+**/bin/
+**/obj/
+*.user
+
+# Local generated state
+infra/.outputs.json
+scripts/.generated/
+
+# Secrets
+*.pfx
+*.pem
+*.key
+*.p12
+local.settings.json
+.ipynb_checkpoints/

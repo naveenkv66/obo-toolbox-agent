@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "TENANT_ID": "<tenant-id>",
+    "REST_API_CLIENT_ID": "<rest-api-application-id>",
+    "REST_PROFILE_CALLER_CLIENT_ID": "<hosted-agent-application-id>",
+    "REST_PROFILE_ADDITIONAL_CALLER_CLIENT_IDS": ""
+  }
+}
